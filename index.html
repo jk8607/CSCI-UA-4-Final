@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYC Subway</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+    <header>
+        <div class="container">
+            <h1>NYC Subway: Worlds Within</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="wtc.html">World Trade Center</a></li>
+                    <li><a href="coney_island.html">Coney Island</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="page-nav">
+            <a href="#background">Background</a>
+            <a href="#journey">Journey in Motion</a>
+            <a href="#mood">Mood Toggle</a>
+        </nav>
+
+        <section id="background">
+            <h2>Background</h2>
+            <p>Recently, I set out on a solo adventure to explore New York City subways, as well as LIRR. This was not only just about transportation, instead, it is a journey to explore the city. I visited places familiar and strange, polished and forgotten. With each train ride, I found out more than only platforms and destinations.</p>
+        </section>
+
+        <section id="journey">
+            <h2>Journey in Motion</h2>
+            <div class="feature-grid">
+                <figure class="video-wrapper">
+                    <video controls width="100%">
+                        <source src="assets/media/LIRR.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>LIRR, Hicksville</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/images/subway.jpg"
+                         srcset="assets/images/subway.jpg 1x, assets/images/subway_2x.jpg 2x"
+                         alt="Subway Sign with C and G trains"
+                         width="1208" height="1496">
+                    <figcaption>Hoyt–Schermerhorn Streets, Brooklyn</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="mood">
+            <button id="moodButton">Switch to Light Mode</button>
+        </section>
+
+        <a class="back-to-top" href="#top">Back to top</a>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>2025 Jiaming Kang. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
